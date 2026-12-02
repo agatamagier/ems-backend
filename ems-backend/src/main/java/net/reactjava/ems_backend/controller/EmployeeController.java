@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@CrossOrigin(origins = {"http://localhost:3000", "https://vercel.app"})
+@CrossOrigin(origins = {"http://localhost:3000", "http://localhost:5173", "https://ems-frontend-react-liard.vercel.app"})
 @RestController
 @RequestMapping("/api/employees")
 @AllArgsConstructor
